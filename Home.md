@@ -21,3 +21,6 @@ It also showed:
 One Oxfam employee was dismissed and three resigned for using prostitutes on Oxfam premises. The use of underage prostitutes was not ruled out
 Two more were dismissed for bullying and intimidation - one of whom also downloaded pornography
 Another man was sacked for failing to protect staff
+
+
+SGV5ISBIYW5kcyBvZmYgbXkgZGF0YS4gIFRoaXMgaXMgbWluZSBhbmQgd2lsbCBhbHdheXMgYmUgbWluZSE=
